@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse online courses by category or search by title.">
+  <title>Our online courses</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="courses">
+    <span class="courses__decoration courses__decoration--dots" aria-hidden="true"></span>
+    <span class="courses__decoration courses__decoration--semicircles" aria-hidden="true"></span>
+    <span class="courses__decoration courses__decoration--angles" aria-hidden="true"></span>
+
+    <div class="courses__container">
+      <header class="courses__header">
+        <p class="courses__eyebrow">Enjoy your studying!</p>
+        <h1 class="courses__title">Our online courses</h1>
+      </header>
+
+      <section class="courses__catalog" aria-label="Course catalog">
+        <div class="courses__toolbar">
+          <div class="course-filters" role="group" aria-label="Filter courses by category">
+            <button class="course-filters__button course-filters__button--active" type="button" data-category="all" aria-pressed="true">
+              All <sup class="course-filters__count" data-count="all">17</sup>
+            </button>
+            <button class="course-filters__button" type="button" data-category="marketing" aria-pressed="false">
+              Marketing <sup class="course-filters__count" data-count="marketing">4</sup>
+            </button>
+            <button class="course-filters__button" type="button" data-category="management" aria-pressed="false">
+              Management <sup class="course-filters__count" data-count="management">3</sup>
+            </button>
+            <button class="course-filters__button" type="button" data-category="hr" aria-pressed="false">
+              HR & Recruiting <sup class="course-filters__count" data-count="hr">5</sup>
+            </button>
+            <button class="course-filters__button" type="button" data-category="design" aria-pressed="false">
+              Design <sup class="course-filters__count" data-count="design">2</sup>
+            </button>
+            <button class="course-filters__button" type="button" data-category="development" aria-pressed="false">
+              Development <sup class="course-filters__count" data-count="development">3</sup>
+            </button>
+          </div>
+
+          <label class="search">
+            <span class="visually-hidden">Search course by title</span> 
+            <input class="search__input" type="search" placeholder="Search course..." autocomplete="off" data-search>
+            <svg class="search__icon" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
+              <circle cx="7" cy="7" r="5.25"></circle>
+              <path d="m11 11 3.25 3.25"></path>
+            </svg>
+          </label>
+        </div>
+
+        <div class="courses__grid" data-course-grid aria-live="polite"></div>
+        <p class="courses__empty" data-empty hidden>No courses match your search.</p>
+
+        <button class="load-more" type="button" data-load-more>
+          <svg class="load-more__icon" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20 7v5h-5"></path>
+            <path d="M4 17v-5h5"></path>
+            <path d="M6.1 8.2A7 7 0 0 1 18.5 7L20 12"></path>
+            <path d="M17.9 15.8A7 7 0 0 1 5.5 17L4 12"></path>
+          </svg>
+          <span>Load more</span>
+        </button>
+      </section>
+    </div>
+  </main>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
