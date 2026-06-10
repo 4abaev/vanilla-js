@@ -8,17 +8,11 @@
 
 html {
   min-width: 320px;
-  scrollbar-gutter: stable;
-}
-
-@supports not (scrollbar-gutter: stable) {
-  html {
-    overflow-y: scroll;
-  }
 }
 
 body {
   margin: 0;
+  overflow-x: hidden;
   color: $color-text;
   background: #fff;
   font-family: "Lato", Arial, sans-serif;
@@ -48,6 +42,7 @@ button {
 
 .courses {
   position: relative;
+  width: 100vw;
   min-height: 100vh;
   padding: 48px 24px 48px;
   overflow: hidden;
@@ -111,7 +106,7 @@ button {
 
   &__decoration--dots {
     top: 44px;
-    right: -22px;
+    right: 0px;
     width: 132px;
     height: 142px;
     opacity: 0.9;
